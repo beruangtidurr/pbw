@@ -10,79 +10,123 @@
 
 <body>
   <div>
-    <h1 class="test1">this is H1 w class of test1 (class selector)</h1>
-    <h2 id="test2">this is h2 w the id of test2 (id selector)</h2>
-    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Commodi ipsam et nulla, aperiam facilis inventore quam
-      neque officiis! Sunt quis debitis consequatur porro in perspiciatis distinctio neque non, veniam perferendis!</p>
-    <h3 id="test2">test jga</h3>
-    <!-- child selector wont work this way -->
-    <li>
-      <p>
-        <a href="" target="_blank">Test</a>
-      </p>
-    </li>
+    <h1 class="test1">CLASS SELECTOR | this text is blueviolet bcs it have "test1" class</h1>
+    <p>HTML code : </p>
+    <pre>
+      h1 class="test1"
+    </pre>
+    <p>css code : </p>
+    <pre>
+      .test1{
+       color: blueviolet;
+      }
+    </pre>
+  </div>
 
-    <!-- but it'll work this way, direct from li to a -->
-    <li>
-      <a href="">RED!</a>
-    </li>
+  <div>
+    <h1 id="test2">ID SELECTOR | this text is aqua bcs it have test2 id</h1>
+    <p>HTML code : </p>
+    <pre>
+      h1 id="test2"
+    </pre>
+    <p>css code : </p>
+    <pre>
+      #test2 {
+      color: aqua;
+      }
+    </pre>
+  </div>
+
+  <div>
+    <h1>CHILD SELECTOR</h1>
     <!-- wont be red bcs no <a></a> -->
-    <li>
-      <p>hey there bb girl</p>
+    <ul>
+      <p>wont be red bcs this is ul > p </p>
       <!-- a yg ini anak dari li, makanya jadi merah merona -->
-      <a href="">pornhub</a>
+      <a href=""> this one is red bcs its ul > a</a>
       <p>
         <!-- ini anak dari p atau cucu dari li makanya gak jadi merah -->
-        <a href="">xnxx</a>
+        <a href="">this one wont be red bcs its ul > p > a (grandchild)</a>
       </p>
-    </li>
+    </ul>
 
+    <p>
+      css code :
+    </p>
+
+    <pre>
+    ul > a{
+     color: red;
+    }
+  </pre>
+  </div>
+
+  <div>
+    <h1>DESCENDANT SELECTOR</h1>
     <!-- descendants selector will work even tho its wrapped w p, not like child selector. -->
     <span>
       <p>
-        <a>desc selector span > a </a>
+        <a>will be blue bcs its decendants selector, ga peduli mau cucu cicit contol lu. semua dibawah span dan bertipe
+          a akan jadi biru. </a>
       </p>
     </span>
-
     <p>
-      <a href="">P TO A</a>
+      css code :
     </p>
+    <pre>
+      span a {
+      color: blue;
+      }
+    </pre>
   </div>
 
-  <hr>
 
   <!-- adjacent siblic selector only p that turns to green that close to the h3, the second p wont be green. -->
   <div>
-    <h3>the second div</h3>
-    <p>GREEN FROM ADJACENT SIBLING SELECTOR Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus, sint
-      minima facilis, ex magni esse quasi error architecto fugiat minus amet eius corporis ea dolore unde voluptates vel
-      assumenda ad!</p>
-    <p>will not be green</p>
+    <h1>ADJACENT SIBLING SELECTOR</h1>
+    <h3>this is the H3 text</h3>
+    <p>this text is green, bcs its the sibling of H3</p>
+    <p>will not be green bcs not the sibling of H3</p>
+    <p>css code : </p>
+    <pre>
+      h3 + p {
+      color: green;
+      cursor: pointer;
+      }
+    </pre>
   </div>
 
-  <hr>
+
   <!-- general sibling selector, ALL the span after the h4 will be pink. -->
   <div>
-    <span>memek gak pink</span>
-    <h4>the third div</h4>
-    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore beatae, perspiciatis vitae, rem delectus facere
-      consequatur ullam totam sequi doloremque architecto! Non modi accusamus est libero et, eos a dolores!</p>
+    <h1>GENERAL SIBLING SELECTOR</h1>
+    <span>this text wont be pink, bcs not the sibling of the h4</span>
+    <h4>this text is the h4</h4>
+    <p>wont be pink, bcs this is p, not span </p>
     <span>
-      <p>hehe pink titties</p>
+      this is pink bcs its span
     </span>
     <span>
-      <p>ahhh yameteee</p>
+      <p>this is span > p , which also be a pink text like ur wet ass pussy </p>
     </span>
+
+    <p>css code : </p>
+    <pre>
+      h4 ~ span {
+      color: pink;
+      }
+    </pre>
   </div>
 
-  <hr>
+
 
   <!-- complex selector  -->
   <div id="complexSelector">
+    <h1>COMPLEX SELECTOR</h1>
     <ul>
       <!-- wont be red bcs thres no "important" class in this <li> -->
-      <li> 
-        this text is 
+      <li>
+        this text is
         <strong>
           not red bcs no important class
         </strong>
@@ -90,24 +134,30 @@
 
       <!-- this one will be red, but only the "fucking red" bcs it have "important" class and the <strong> -->
       <li class="important">
-        but this one is 
+        but this one is
         <strong>
           fucking redddd
         </strong>
       </li>
 
       <!-- this one wont be red bcs it have no <strong>  -->
-      <li class="important"> 
-        wont be red bcs no strong 
+      <li class="important">
+        wont be red bcs no strong
       </li>
     </ul>
 
+    <p>css code : </p>
+    <pre>
+      #complexSelector li.important strong {
+	    color: red;
+      }
+    </pre>
+
   </div>
 
-  <hr>
 
   <span>
-    <h1>Title span</h1>
+    <h1>Only a Span</h1>
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias omnis quo odit unde cumque vel totam sint qui
       aperiam ea et illo magnam, sunt nisi sed magni amet temporibus consectetur. </p>
   </span>

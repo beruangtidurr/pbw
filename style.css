@@ -1,7 +1,21 @@
 
 /* universal selector */
 * {
-  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background-color: #141414;
+}
+
+div{
+  background-color: #242424;
+  border: 1px;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 20px;
+  border-style: solid;
+  border-color: white;
 }
 
 /* type selector  */
@@ -20,7 +34,7 @@ body {
 }
 
 /* child selector */
-li > a{
+ul > a{
   color: red;
 }
 
