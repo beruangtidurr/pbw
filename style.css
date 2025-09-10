@@ -40,3 +40,8 @@ h3 + p {
 h4 ~ span {
   color: pink;
 }
+
+#complexSelector li.important strong {
+	color: red;
+}
+
