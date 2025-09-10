@@ -8,7 +8,14 @@ body{
   background-color: #141414;
 }
 
-div{
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 8px 0 0 0;
+  position:relative;
+}
+
+.card{
   background-color: #242424;
   border: 1px;
   margin: 10px;

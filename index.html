@@ -9,7 +9,11 @@
 </head>
 
 <body>
-  <div>
+
+  <div class="container">
+    <div class="flexbox">
+    
+  <div class="card">
     <h1 class="test1">CLASS SELECTOR | this text is blueviolet bcs it have "test1" class</h1>
     <p>HTML code : </p>
     <pre>
@@ -23,7 +27,7 @@
     </pre>
   </div>
 
-  <div>
+  <div class="card">
     <h1 id="test2">ID SELECTOR | this text is aqua bcs it have test2 id</h1>
     <p>HTML code : </p>
     <pre>
@@ -37,7 +41,7 @@
     </pre>
   </div>
 
-  <div>
+  <div class="card">
     <h1>CHILD SELECTOR</h1>
     <!-- wont be red bcs no <a></a> -->
     <ul>
@@ -61,7 +65,7 @@
   </pre>
   </div>
 
-  <div>
+  <div class="card">
     <h1>DESCENDANT SELECTOR</h1>
     <!-- descendants selector will work even tho its wrapped w p, not like child selector. -->
     <span>
@@ -82,7 +86,7 @@
 
 
   <!-- adjacent siblic selector only p that turns to green that close to the h3, the second p wont be green. -->
-  <div>
+  <div class="card">
     <h1>ADJACENT SIBLING SELECTOR</h1>
     <h3>this is the H3 text</h3>
     <p>this text is green, bcs its the sibling of H3</p>
@@ -98,7 +102,7 @@
 
 
   <!-- general sibling selector, ALL the span after the h4 will be pink. -->
-  <div>
+  <div class="card">
     <h1>GENERAL SIBLING SELECTOR</h1>
     <span>this text wont be pink, bcs not the sibling of the h4</span>
     <h4>this text is the h4</h4>
@@ -121,7 +125,7 @@
 
 
   <!-- complex selector  -->
-  <div id="complexSelector">
+  <div id="complexSelector" class="card">
     <h1>COMPLEX SELECTOR</h1>
     <ul>
       <!-- wont be red bcs thres no "important" class in this <li> -->
@@ -155,12 +159,14 @@
 
   </div>
 
+  </div>
 
   <span>
     <h1>Only a Span</h1>
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias omnis quo odit unde cumque vel totam sint qui
       aperiam ea et illo magnam, sunt nisi sed magni amet temporibus consectetur. </p>
   </span>
+
 </body>
 
 </html>
