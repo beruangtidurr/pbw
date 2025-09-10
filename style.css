@@ -41,6 +41,7 @@ h4 ~ span {
   color: pink;
 }
 
+/* complex selector */
 #complexSelector li.important strong {
 	color: red;
 }
