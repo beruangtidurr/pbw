@@ -1,0 +1,42 @@
+
+/* universal selector */
+* {
+  background-color: black;
+}
+
+/* type selector  */
+body {
+  color: white;
+}
+
+/* class selector */
+.test1{
+  color: blueviolet;
+}
+
+/* id selector */
+#test2 {
+  color: aqua;
+}
+
+/* child selector */
+li > a{
+  color: red;
+}
+
+/* descendants selector */
+span a {
+  color: blue;
+}
+
+/* adjacent sibling selector */
+h3 + p {
+  color: green;
+  cursor: pointer;
+}
+
+
+/* general siblic selector  */
+h4 ~ span {
+  color: pink;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div>
+    <h1 class="test1">this is H1 w class of test1 (class selector)</h1> 
+    <h2 id="test2">this is h2 w the id of test2 (id selector)</h2>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Commodi ipsam et nulla, aperiam facilis inventore quam neque officiis! Sunt quis debitis consequatur porro in perspiciatis distinctio neque non, veniam perferendis!</p>
+    <h3 id="test2">test jga</h3>
+    <!-- child selector wont work this way -->
+    <li>
+      <p>
+      <a href="" target="_blank">Test</a>
+      </p>
+    </li>
+
+    <!-- but it'll work this way, direct from li to a -->
+    <li>
+      <a href="">RED!</a>
+    </li>
+    <!-- wont be red bcs no <a></a> -->
+    <li>
+      Test
+    </li>
+
+    <!-- descendants selector will work even tho its wrapped w p, not like child selector. -->
+    <span>
+      <p>
+        <a>desc selector span > a </a>
+      </p>
+    </span>
+
+    <p>
+      <a href="">P TO A</a>
+    </p>
+  </div>
+
+  <hr>
+
+  <!-- adjacent siblic selector only p that turns to green that close to the h3, the second p wont be green. -->
+  <div>
+    <h3>the second div</h3>
+    <p>GREEN FROM ADJACENT SIBLING SELECTOR Lorem ipsum, dolor sit amet consectetur adipisicing elit. Delectus, sint minima facilis, ex magni esse quasi error architecto fugiat minus amet eius corporis ea dolore unde voluptates vel assumenda ad!</p>
+    <p>will not be green</p>
+  </div>
+
+  <hr>
+  <!-- general sibling selector, ALL the span after the h4 will be pink. -->
+  <div>
+    <span>memek gak pink</span>
+    <h4>the third div</h4>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore beatae, perspiciatis vitae, rem delectus facere consequatur ullam totam sequi doloremque architecto! Non modi accusamus est libero et, eos a dolores!</p>
+    <span>
+      <p>hehe pink titties</p>
+    </span>
+    <span>
+      <p>ahhh yameteee</p>
+    </span>
+  </div>
+
+  <hr>
+
+  <span>
+    <h1>Title span</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias omnis quo odit unde cumque vel totam sint qui aperiam ea et illo magnam, sunt nisi sed magni amet temporibus consectetur. </p>
+  </span>
+</body>
+</html>
