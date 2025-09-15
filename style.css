@@ -1,0 +1,35 @@
+#container{
+  background-color: red;
+  padding: 10px;
+}
+
+#container div{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 20px;
+  text-align: justify;
+  width: 400px;
+  border: 1px solid black;
+  padding: 30px;
+  margin: 10px;
+  height: 160px;
+  overflow: auto;
+  margin: 10px auto;
+  position: relative;
+  z-index: 2;
+}
+
+span {
+  font-weight: bold;
+  font-style: italic;
+}
+
+#box {
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+    float: left;
+    position: fixed;
+    top: 35px;
+    left: 750px;
+    z-index: 1;
+}

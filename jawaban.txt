@@ -1,0 +1,31 @@
+Bryan Heinz
+6182301027
+
+no 3
+a) Warna yang dipakai untuk style tulisan adalah biru (sesuai dengan style internal.
+b) Margin dari default body nya, jadi harus body{ margin:0; }
+c) Untuk menghilangkan batas putih, kita perlu mengatur margin dan padding body menjadi 0.
+
+no 4
+a) warna background akan menjadi merah, hal tersebut terjadi karena urutannya.
+
+no 5
+a) inline style > internal style > external style
+b) menambahkan !important pada deklarasi style lightblue
+
+no 8
+a) Total jarak dari kotak berwarna biru sampai border adalah 20px
+dari padding 10px + margin div dalam 10px sehingga didapatkan angka 20px
+b) lebar yang dimaksud adalah lebar content
+c) dengan menambahkan box-sizing: border-box, maka lebar 400px akan mencakup konten, padding, dan border
+jadi total nya 400px.
+
+no 9 
+a) tambahkan overflow : auto;
+
+no 10
+a) tambahkan margin: 10px auto;
+
+no 11
+a) gunakan, position fixed, dan pastikan gunakan zindex, zindex utk box hrs lebih rendah dari 
+zindex container div agar text masih dibawah box.
