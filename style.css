@@ -28,7 +28,7 @@ span {
     height: 100px;
     background-color: lightgreen;
     float: left;
-    position: fixed;
+    position: absolute;
     top: 35px;
     left: 750px;
     z-index: 1;
