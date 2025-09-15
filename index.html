@@ -1,0 +1,152 @@
+<!-- 
+ 1. Mengapa input-input tersebut harus disimpan diantara tag <form></form>?  
+ Agar bisa menentukan bagaimana Data akan dikirim ke server secara terstruktur
+ 2. Jelaskan bagaimana seluruh data pada form ini akan diambil dan dikirim ke server?  
+ Data akan dikirim ke server ketika tombol submit di pencet, data akan di kirim secara 
+ berpasangan name-value, dimana name adalah atribut dari elemen, dan value adalah 
+ nilai nya. 
+ 3. Apa yang terjadi ketika tombol tersebut di-klik? 
+Tidak terjadi apa apa karena belum memiliki fungsi apapun / belum juga terkonek dengan
+server
+ 4. Apa  yang  terjadi  ketika  tombol  tersebut  di-klik?  Kesimpulan  apa  yang  dapat  diambil  dari 
+ perubahan tersebut? 
+ Akan mengirimkan data karena button tersebut memiliki fungsi / sudah terkoneksi dengan
+ server.
+ 5. Apa yang terjadi ketika tombol tersebut di-klik?
+ Sama seperti input type="button", button dengan type="button" tidak mengirimkan form 
+ ketika diklik karena tidak memiliki function bawaan untuk mengirimkan form
+ 6. Apa yang terjadi ketika tombol tersebut di-klik?  
+ Button dengan type="submit" akan mengirimkan form ketika diklik, sama seperti input type="submit".
+ 7. Apa kesimpulan yang dapat diambil dari perbedaan kode di nomor 7 dan nomor 9? 
+ Baik input type="submit" maupun button type="submit" memiliki fungsi yang sama yaitu 
+ mengirimkan form. Perbedaannya hanya pada cara penulisannya dan fleksibilitas dalam 
+ menambahkan konten (button tag dapat berisi elemen HTML lain, sedangkan input hanya teks).
+ 8. Apa perbedaannya? Kesimpulan apa yang dapat diambil?  
+ Dengan method GET, data form ditambahkan ke URL sebagai parameter query (terlihat di address bar).
+ Dengan method POST, data form dikirim dalam body request (tidak terlihat di address bar).
+ Kesimpulan: GET cocok untuk data tidak sensitif dan permintaan yang dapat di-bookmark, 
+ sedangkan POST lebih aman untuk data sensitif seperti password.
+ 9. Menurut anda mana yang lebih baik antara method “GET” dan “POST”? Jelaskan
+ Untuk form registrasi yang mengandung data sensitif seperti password, method POST lebih baik 
+ karena data tidak terlihat di URL dan tidak disimpan dalam history browser. POST juga tidak 
+ memiliki batasan panjang URL seperti GET.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Selamat datang di registrasi situs Koobface!</h1>
+  <p>Untuk menyelesaikan registrasi, silahkan mengisi form di bawah ini:</p>
+  <form action="action.php">
+  <table>
+    <tr>
+      <td>
+        First Name:
+      </td>
+      <td><input type="text" id="fName"></td>
+    </tr>
+    <tr>
+      <td>
+        Last Name:
+      </td>
+      <td>
+        <input type="text" id="lName">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Tanggal lahir:
+      </td>
+      <td>
+        <input type="date" id="bDay">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Password
+      </td>
+      <td>
+        <input type="password" id="pass">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Re-type Password:
+      </td>
+      <td>
+        <input type="password" id="rePass">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        About me:
+      </td>
+      <td>
+        <textarea name="" id="aboutMe" cols="25" rows="4" style="resize: none;"></textarea>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <label for="gender">Jenis Kelamin</label>
+      </td>
+      <td>
+        <input type="radio" id="male" name="gender" value="male"><label for="male">Male</label>
+        <br>
+        <input type="radio" id="female" name="gender" value="female"><label for="female">Female</label>
+        <br>
+        <input type="radio" id="nonBinary" name="gender" value="nonbinary"><label for="nonBinary">Non-Binary</label>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Interest:
+      </td>
+      <td>
+        <input type="checkbox" id="cMan" value="interestMan"><label for="cMan">Man</label>
+        <br>
+        <input type="checkbox" id="cWoman" value="interestWoman"><label for="cWoman">Woman</label>
+        <br>
+        <input type="checkbox" id="networking" value="interestNetworking"><label for="networking">Networking</label>
+        <br>
+        <input type="checkbox" id="gaming" value="interestGaming"><label for="gaming">Gaming</label>
+        <br>
+        <input type="checkbox" id="advertising" value="interestAdvertising"><label for="advertising">Advertising</label>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Country:
+      </td>
+      <td>
+        <select name="" id="">
+          <option value="bolivia">Bolivia</option>
+          <option value="china">China</option>
+          <option value="india">India</option>
+          <option value="indonesia">Indonesia</option>
+          <option value="unitedkingdom">United Kingdom</option>
+          <option value="unitedstates">United States</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Upload your <br> profile picutre
+      </td>
+      <td>
+        <input type="file">
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <input type="button" value="Submit">
+      </td>
+    </tr>
+  </table>
+  </form>
+</body>
+</html>
