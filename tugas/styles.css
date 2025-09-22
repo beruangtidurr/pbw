@@ -1,0 +1,38 @@
+#main{
+  display: flex;
+  border: 2px solid black;
+  height: 100px;
+  justify-content: center;
+  align-items: center;
+}
+
+body{
+  margin: 0;
+}
+
+#main > div {
+  width: 600px;
+  display: inline-flex;
+  text-align: center;
+  border: 2px solid grey;
+  justify-content: space-around;
+}
+
+.box{
+  /* padding-top: 10px;
+  padding-bottom: 10px; */
+  padding: 10px 0px 10px 0px;
+  text-align: center;
+  justify-content: center;
+  width: 100px;
+}
+
+.box:nth-child(odd){
+  background-color: yellow;
+  font-weight: bold;
+}
+
+.box:nth-child(even){
+  background-color: blue;
+  font-style: italic;
+}
